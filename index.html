@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<style>
+    body{
+        background: url(fondo.avif);
+        background-size: cover;
+    }
+    p{
+        padding-left: 150px;
+        text-align: justify;
+        font-size: 20px;
+        color: wheat;
+    }
+    h1{
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        padding-top: 20px;
+        text-align: center;
+        color: white;
+    }
+</style>
+<body>
+    <h1>  FORMULARIO DEL  PROYECTO INTERDISCIPLINARIO </h1>
+    <div style="display:flex;">
+        <img src="logo.png" style="width:200px; height: 200px; padding-right: 200px; padding-left: 100px;">
+    <center><div style="width: 600px; height: 500px; background-color:midnightblue; margin-top: 50px; border-radius: 20px;">
+    <form  method="post">
+        <p style="padding-top: 70px;"> Fecha de produccion <input type="date" name="Fecha"></p>
+        <p> Cantidad de ladrillos <input type="number" name="cantidad"></p>
+        <p> Tipo de plastico <input type="text"  name="Tipo"></p>
+        <p> Peso del ladrillo <input type="number"  name="Peso">Kg</p>
+        <p> Color de plastico <input type="color"  name="color"></p>
+        <p> Responsable <input type="text"  name="Responsable"></p>
+        <p> Costo aproximado <input type="number"  name="Costo">$</p>
+        <input type="submit" value="Enviar" style="margin-left: 50px;">
+    </form>
+    </div> </center>
+    </div>
+</body>
+</html>
